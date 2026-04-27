@@ -9,6 +9,12 @@ class NotesView extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16.0),
       child: Scaffold(
+        floatingActionButton: FloatingActionButton(
+          onPressed: () {},
+          shape:RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),  
+          backgroundColor: Colors.cyanAccent,
+          child: Icon(Icons.add, color: Colors.black,),
+        ),
         body: const NotesViewBody(),
       ),
     );
