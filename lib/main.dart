@@ -12,6 +12,7 @@ class NotesApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme:ThemeData(
+        fontFamily: 'Gendy',
         brightness: Brightness.dark,
         scaffoldBackgroundColor: Colors.black,
       ),
